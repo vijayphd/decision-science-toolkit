@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dstoolkit"
+version = "0.1.0"
+description = "Readable implementations of classic decision-science methods for teaching: AHP, TOPSIS, decision criteria, decision trees, queueing, transportation and assignment."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Dr. Vijayakumar P"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "pandas>=2.2", "scipy>=1.11"]
+
+[project.urls]
+Homepage = "https://github.com/vijayphd/decision-science-toolkit"
+
+[tool.setuptools]
+packages = ["dstoolkit"]
