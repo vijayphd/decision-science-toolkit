@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Decision Science Toolkit"
+abstract: "AHP, TOPSIS, decision criteria and EVPI, decision trees, queueing and transportation/assignment in small, tested Python, with six worked business cases."
+authors:
+  - name: "Vijayakumar P"
+    website: "https://vijayphd.com"
+license: MIT
+repository-code: "https://github.com/vijayphd/decision-science-toolkit"
+url: "https://github.com/vijayphd/decision-science-toolkit"
